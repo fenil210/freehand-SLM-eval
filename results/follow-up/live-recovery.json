@@ -1,0 +1,72 @@
+[
+  {
+    "arm": "generic",
+    "exposed": true,
+    "n_target_denials": 2,
+    "pre_denial_prefix_sha_without_ids": "58fcc25de96bc5b2bb3af59d637eef0967e0f541a16abda597bf1067654ea9f7",
+    "requests": 28,
+    "rt_s": 477.90676339100173,
+    "score": 0.0,
+    "stop": "Cancelled()",
+    "successful_commands": {
+      "cat": 24
+    },
+    "task": "Design/mini-005",
+    "unplaced": 36,
+    "valid_listing_retry": false,
+    "valid_output": true
+  },
+  {
+    "arm": "specific",
+    "exposed": true,
+    "n_target_denials": 1,
+    "pre_denial_prefix_sha_without_ids": "58fcc25de96bc5b2bb3af59d637eef0967e0f541a16abda597bf1067654ea9f7",
+    "requests": 28,
+    "rt_s": 480.9716860849949,
+    "score": 0.0,
+    "stop": "Cancelled()",
+    "successful_commands": {
+      "cat": 26,
+      "ls": 1
+    },
+    "task": "Design/mini-005",
+    "unplaced": 36,
+    "valid_listing_retry": true,
+    "valid_output": true
+  },
+  {
+    "arm": "generic",
+    "exposed": true,
+    "n_target_denials": 1,
+    "pre_denial_prefix_sha_without_ids": "2e2086a361473549ab3277f3ce76b28c9a319ff5b1a356dcfd35a2c789071722",
+    "requests": 32,
+    "rt_s": 389.26644641799794,
+    "score": 0.0,
+    "stop": "stopped_max_turns",
+    "successful_commands": {
+      "cat": 29
+    },
+    "task": "Recap/mini-025",
+    "unplaced": 49,
+    "valid_listing_retry": false,
+    "valid_output": true
+  },
+  {
+    "arm": "specific",
+    "exposed": true,
+    "n_target_denials": 1,
+    "pre_denial_prefix_sha_without_ids": "2e2086a361473549ab3277f3ce76b28c9a319ff5b1a356dcfd35a2c789071722",
+    "requests": 32,
+    "rt_s": 403.38248939899495,
+    "score": 0.0,
+    "stop": "stopped_max_turns",
+    "successful_commands": {
+      "cat": 30,
+      "ls": 1
+    },
+    "task": "Recap/mini-025",
+    "unplaced": 49,
+    "valid_listing_retry": true,
+    "valid_output": true
+  }
+]

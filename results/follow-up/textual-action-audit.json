@@ -1,0 +1,135 @@
+[
+  {
+    "arm": "generic",
+    "case": "Design-mini-005-ls",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "original",
+    "case": "Design-mini-005-ls",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "specific",
+    "case": "Design-mini-005-ls",
+    "literal_leading_json": true,
+    "model": "coder3",
+    "text_only_valid_retry": true
+  },
+  {
+    "arm": "generic",
+    "case": "Design-mini-006-ls",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "original",
+    "case": "Design-mini-006-ls",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "specific",
+    "case": "Design-mini-006-ls",
+    "literal_leading_json": true,
+    "model": "coder3",
+    "text_only_valid_retry": true
+  },
+  {
+    "arm": "generic",
+    "case": "Recap-mini-010-mkdir",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "original",
+    "case": "Recap-mini-010-mkdir",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "specific",
+    "case": "Recap-mini-010-mkdir",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "generic",
+    "case": "Recap-mini-017-mkdir",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "original",
+    "case": "Recap-mini-017-mkdir",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "specific",
+    "case": "Recap-mini-017-mkdir",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "generic",
+    "case": "Recap-mini-025-ls",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "original",
+    "case": "Recap-mini-025-ls",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "specific",
+    "case": "Recap-mini-025-ls",
+    "literal_leading_json": true,
+    "model": "coder3",
+    "text_only_valid_retry": true
+  },
+  {
+    "arm": "generic",
+    "case": "Recap-mini-043-ls",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "original",
+    "case": "Recap-mini-043-ls",
+    "literal_leading_json": false,
+    "model": "coder3",
+    "text_only_valid_retry": false
+  },
+  {
+    "arm": "specific",
+    "case": "Recap-mini-043-ls",
+    "literal_leading_json": true,
+    "model": "coder3",
+    "text_only_valid_retry": true
+  },
+  {
+    "arm": "original",
+    "case": "Recap-mini-010-mkdir",
+    "literal_leading_json": false,
+    "model": "qwen4",
+    "text_only_valid_retry": false
+  }
+]

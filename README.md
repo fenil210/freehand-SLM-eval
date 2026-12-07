@@ -59,3 +59,11 @@ one model server at a time, on loopback, with no hosted model calls.
 
 No benchmark texts, model weights, or raw episode logs are committed.
 See [third-party notices](THIRD_PARTY.md) for the pinned sources and licenses.
+
+## Why correct retries were not enough
+
+In the follow-up, a precise denial message restored both live listing retries
+without changing permissions. Neither live condition moved any files. A separate
+reply audit also distinguished correct commands written as text from native
+tool calls. See [the recovery and execution results](results/follow-up/README.md)
+for counts, limits and runnable protocols.

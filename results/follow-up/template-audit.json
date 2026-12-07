@@ -1,0 +1,28 @@
+[
+  {
+    "linked_probe_prompt_matches_server": true,
+    "model": "qwen4",
+    "parser_counts": {
+      "bare": 0,
+      "enveloped": 1
+    },
+    "server": {
+      "denial_inside_tool_response": true,
+      "prompt_sha256": "e0a5d0a5a5587fb7b56263a8e914580cb0581bbb8e1f94f82a54e25eea0c9996",
+      "rendered_history_has_argument_object": true
+    }
+  },
+  {
+    "linked_probe_prompt_matches_server": true,
+    "model": "coder3",
+    "parser_counts": {
+      "bare": 0,
+      "enveloped": 1
+    },
+    "server": {
+      "denial_inside_tool_response": true,
+      "prompt_sha256": "e0a5d0a5a5587fb7b56263a8e914580cb0581bbb8e1f94f82a54e25eea0c9996",
+      "rendered_history_has_argument_object": true
+    }
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "accepted": 0,
+    "arm": "literal",
+    "case": 1,
+    "exact_file_state": false,
+    "rejected": 3,
+    "requests": 4,
+    "usage": {
+      "completion_tokens": 256,
+      "prompt_tokens": 1302,
+      "total_tokens": 1558
+    },
+    "wall_s": 22.491182272002334
+  },
+  {
+    "accepted": 2,
+    "arm": "typed",
+    "case": 1,
+    "exact_file_state": true,
+    "rejected": 3,
+    "requests": 5,
+    "usage": {
+      "completion_tokens": 372,
+      "prompt_tokens": 2526,
+      "total_tokens": 2898
+    },
+    "wall_s": 35.16365209400101
+  },
+  {
+    "accepted": 0,
+    "arm": "literal",
+    "case": 16,
+    "exact_file_state": false,
+    "rejected": 1,
+    "requests": 2,
+    "usage": {
+      "completion_tokens": 74,
+      "prompt_tokens": 522,
+      "total_tokens": 596
+    },
+    "wall_s": 6.145014246998471
+  },
+  {
+    "accepted": 2,
+    "arm": "typed",
+    "case": 16,
+    "exact_file_state": true,
+    "rejected": 1,
+    "requests": 3,
+    "usage": {
+      "completion_tokens": 208,
+      "prompt_tokens": 1301,
+      "total_tokens": 1509
+    },
+    "wall_s": 17.882743011003186
+  },
+  {
+    "accepted": 0,
+    "arm": "literal",
+    "case": 25,
+    "exact_file_state": false,
+    "rejected": 2,
+    "requests": 3,
+    "usage": {
+      "completion_tokens": 174,
+      "prompt_tokens": 854,
+      "total_tokens": 1028
+    },
+    "wall_s": 14.495779614997446
+  },
+  {
+    "accepted": 0,
+    "arm": "typed",
+    "case": 25,
+    "exact_file_state": false,
+    "rejected": 1,
+    "requests": 2,
+    "usage": {
+      "completion_tokens": 63,
+      "prompt_tokens": 752,
+      "total_tokens": 815
+    },
+    "wall_s": 5.15107493600226
+  },
+  {
+    "accepted": 0,
+    "arm": "literal",
+    "case": 3,
+    "exact_file_state": false,
+    "rejected": 7,
+    "requests": 5,
+    "usage": {
+      "completion_tokens": 530,
+      "prompt_tokens": 2409,
+      "total_tokens": 2939
+    },
+    "wall_s": 40.9503106359989
+  },
+  {
+    "accepted": 1,
+    "arm": "typed",
+    "case": 3,
+    "exact_file_state": false,
+    "rejected": 6,
+    "requests": 5,
+    "usage": {
+      "completion_tokens": 397,
+      "prompt_tokens": 3024,
+      "total_tokens": 3421
+    },
+    "wall_s": 33.378921042
+  }
+]

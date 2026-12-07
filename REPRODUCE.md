@@ -82,3 +82,29 @@ python figures/render_study_figures.py --out-dir figures
 Pass `--results-dir phase1/infoorg` to plot a complete local replay
 instead of the committed summaries. Keep new raw output and rendered
 figures out of the repository.
+
+## Follow-up diagnostics
+
+The [follow-up export](results/follow-up/README.md) contains the observed
+action and file-state metrics. To sample again, first reproduce the primary
+runs; the recovery script extracts six prefixes from the generated native
+transcripts. Its first verify step freezes their hashes, which bind the local
+model-visible paths. An exact historical replay cannot be inferred from a
+different directory. Only the code, protocols and derived results are public.
+
+From `phase1/infoorg`, run the controlled studies in order:
+
+```sh
+bash ../setup/restore-coder3.sh
+bash restore-execution-inputs.sh
+python execution_study.py --verify
+python recovery_study.py --verify
+flock -n /tmp/freehand-inference.lock bash -c 'ulimit -v 7714843; python -u recovery_study.py'
+bash run-execution-after-recovery.sh
+bash run-recovery-live.sh 9>/tmp/freehand-inference.lock
+python audit_recovery_intent.py
+python audit_recovery_live.py
+```
+
+For the no-sampling template and parser check, see
+[template-probe](phase1/infoorg/template-probe/README.md).
