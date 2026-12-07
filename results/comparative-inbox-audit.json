@@ -1,0 +1,1462 @@
+[
+  {
+    "task": "Design/mini-003",
+    "arm": "freehand",
+    "n_records": 36,
+    "unplaced": 36,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-005",
+    "arm": "freehand",
+    "n_records": 36,
+    "unplaced": 36,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-006",
+    "arm": "freehand",
+    "n_records": 36,
+    "unplaced": 36,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-007",
+    "arm": "freehand",
+    "n_records": 36,
+    "unplaced": 36,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-008",
+    "arm": "freehand",
+    "n_records": 36,
+    "unplaced": 36,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-009",
+    "arm": "freehand",
+    "n_records": 36,
+    "unplaced": 36,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-048",
+    "arm": "freehand",
+    "n_records": 36,
+    "unplaced": 36,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-003",
+    "arm": "freehand",
+    "n_records": 48,
+    "unplaced": 48,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-005",
+    "arm": "freehand",
+    "n_records": 42,
+    "unplaced": 42,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-010",
+    "arm": "freehand",
+    "n_records": 51,
+    "unplaced": 51,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-017",
+    "arm": "freehand",
+    "n_records": 46,
+    "unplaced": 46,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-025",
+    "arm": "freehand",
+    "n_records": 49,
+    "unplaced": 49,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-030",
+    "arm": "freehand",
+    "n_records": 59,
+    "unplaced": 59,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-031",
+    "arm": "freehand",
+    "n_records": 52,
+    "unplaced": 52,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-037",
+    "arm": "freehand",
+    "n_records": 49,
+    "unplaced": 49,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-041",
+    "arm": "freehand",
+    "n_records": 52,
+    "unplaced": 52,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-042",
+    "arm": "freehand",
+    "n_records": 50,
+    "unplaced": 50,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-043",
+    "arm": "freehand",
+    "n_records": 40,
+    "unplaced": 40,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-044",
+    "arm": "freehand",
+    "n_records": 49,
+    "unplaced": 49,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-003",
+    "arm": "react",
+    "n_records": 36,
+    "unplaced": 36,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-005",
+    "arm": "react",
+    "n_records": 36,
+    "unplaced": 25,
+    "official_structure_score": 0.3413463597867076,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 471,
+        "inbox_pair": 761
+      },
+      "1": {
+        "placed_pair": 36,
+        "inbox_pair": 39
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 507,
+      "inbox_pair": 800
+    },
+    "directly_actioned_agreement_fraction": 0.38791124713083397,
+    "same_subset_silhouette_structure_score": 0.365334504446715,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 567,
+        "inbox_pair": 761
+      },
+      "1": {
+        "placed_pair": 48,
+        "inbox_pair": 39
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-006",
+    "arm": "react",
+    "n_records": 36,
+    "unplaced": 36,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-007",
+    "arm": "react",
+    "n_records": 36,
+    "unplaced": 36,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-008",
+    "arm": "react",
+    "n_records": 36,
+    "unplaced": 22,
+    "official_structure_score": 0.34994041876885446,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "inbox_pair": 701,
+        "placed_pair": 705
+      },
+      "1": {
+        "placed_pair": 49,
+        "inbox_pair": 35
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "inbox_pair": 736,
+      "placed_pair": 754
+    },
+    "directly_actioned_agreement_fraction": 0.5060402684563758,
+    "same_subset_silhouette_structure_score": 0.3589497185728407,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "inbox_pair": 701,
+        "placed_pair": 675
+      },
+      "1": {
+        "placed_pair": 54,
+        "inbox_pair": 35
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-009",
+    "arm": "react",
+    "n_records": 36,
+    "unplaced": 0,
+    "official_structure_score": 0.2617615720109276,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 937
+      },
+      "1": {
+        "placed_pair": 67
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 1004
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.6224026662138062,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 1395
+      },
+      "1": {
+        "placed_pair": 207
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-048",
+    "arm": "react",
+    "n_records": 36,
+    "unplaced": 0,
+    "official_structure_score": 0.19740035250104787,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 837
+      },
+      "1": {
+        "placed_pair": 50
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 887
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.7272210369893554,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 2121
+      },
+      "1": {
+        "placed_pair": 216
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-003",
+    "arm": "react",
+    "n_records": 48,
+    "unplaced": 41,
+    "official_structure_score": 0.20486815367827635,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "inbox_pair": 1564,
+        "placed_pair": 189
+      },
+      "1": {
+        "inbox_pair": 179,
+        "placed_pair": 16
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "inbox_pair": 1743,
+      "placed_pair": 205
+    },
+    "directly_actioned_agreement_fraction": 0.10523613963039015,
+    "same_subset_silhouette_structure_score": 0.1904327106279437,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "inbox_pair": 1564,
+        "placed_pair": 142
+      },
+      "1": {
+        "inbox_pair": 179,
+        "placed_pair": 17
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-005",
+    "arm": "react",
+    "n_records": 42,
+    "unplaced": 42,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-010",
+    "arm": "react",
+    "n_records": 51,
+    "unplaced": 51,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-017",
+    "arm": "react",
+    "n_records": 46,
+    "unplaced": 46,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-025",
+    "arm": "react",
+    "n_records": 49,
+    "unplaced": 29,
+    "official_structure_score": 0.25587978751125534,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 1293,
+        "inbox_pair": 1638
+      },
+      "1": {
+        "inbox_pair": 223,
+        "placed_pair": 235
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 1528,
+      "inbox_pair": 1861
+    },
+    "directly_actioned_agreement_fraction": 0.45087046326349955,
+    "same_subset_silhouette_structure_score": 0.17425495202039698,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 343,
+        "inbox_pair": 1638
+      },
+      "1": {
+        "inbox_pair": 223,
+        "placed_pair": 35
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-030",
+    "arm": "react",
+    "n_records": 59,
+    "unplaced": 44,
+    "official_structure_score": 0.2525723704692997,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 973,
+        "inbox_pair": 3020
+      },
+      "1": {
+        "inbox_pair": 445,
+        "placed_pair": 119
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 1092,
+      "inbox_pair": 3465
+    },
+    "directly_actioned_agreement_fraction": 0.23963133640552994,
+    "same_subset_silhouette_structure_score": 0.20830234071247006,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "1": {
+        "placed_pair": 54,
+        "inbox_pair": 445
+      },
+      "0": {
+        "placed_pair": 339,
+        "inbox_pair": 3020
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-031",
+    "arm": "react",
+    "n_records": 52,
+    "unplaced": 0,
+    "official_structure_score": 0.1464424500565236,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 1611
+      },
+      "1": {
+        "placed_pair": 335
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 1946
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.23461826594245327,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 3096
+      },
+      "1": {
+        "placed_pair": 675
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-037",
+    "arm": "react",
+    "n_records": 49,
+    "unplaced": 49,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-041",
+    "arm": "react",
+    "n_records": 52,
+    "unplaced": 32,
+    "official_structure_score": 0.21936383225357964,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 1399,
+        "inbox_pair": 2397
+      },
+      "1": {
+        "placed_pair": 243,
+        "inbox_pair": 522
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 1642,
+      "inbox_pair": 2919
+    },
+    "directly_actioned_agreement_fraction": 0.3600087700065775,
+    "same_subset_silhouette_structure_score": 0.20404563646830015,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 797,
+        "inbox_pair": 2397
+      },
+      "1": {
+        "placed_pair": 119,
+        "inbox_pair": 522
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-042",
+    "arm": "react",
+    "n_records": 50,
+    "unplaced": 30,
+    "official_structure_score": 0.24903784907891266,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 1249,
+        "inbox_pair": 1743
+      },
+      "1": {
+        "placed_pair": 255,
+        "inbox_pair": 156
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 1504,
+      "inbox_pair": 1899
+    },
+    "directly_actioned_agreement_fraction": 0.44196297384660593,
+    "same_subset_silhouette_structure_score": 0.20555595452814238,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 997,
+        "inbox_pair": 1743
+      },
+      "1": {
+        "placed_pair": 129,
+        "inbox_pair": 156
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-043",
+    "arm": "react",
+    "n_records": 40,
+    "unplaced": 35,
+    "official_structure_score": 0.13793048062450444,
+    "actual_agreed_triplets_by_level": {
+      "1": {
+        "inbox_pair": 160,
+        "placed_pair": 13
+      },
+      "0": {
+        "inbox_pair": 696,
+        "placed_pair": 63
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "inbox_pair": 856,
+      "placed_pair": 76
+    },
+    "directly_actioned_agreement_fraction": 0.0815450643776824,
+    "same_subset_silhouette_structure_score": 0.12015012474268558,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "1": {
+        "inbox_pair": 160
+      },
+      "0": {
+        "inbox_pair": 696
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-044",
+    "arm": "react",
+    "n_records": 49,
+    "unplaced": 49,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.0,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-003",
+    "arm": "direct",
+    "n_records": 36,
+    "unplaced": 0,
+    "official_structure_score": 0.09832288585737572,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 423
+      },
+      "1": {
+        "placed_pair": 16
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 439
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.7933270428382714,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 2916
+      },
+      "1": {
+        "placed_pair": 186
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-005",
+    "arm": "direct",
+    "n_records": 36,
+    "unplaced": 0,
+    "official_structure_score": 0.12081492375171911,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 410
+      },
+      "1": {
+        "placed_pair": 29
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 439
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.7197570223074775,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 2403
+      },
+      "1": {
+        "placed_pair": 192
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-006",
+    "arm": "direct",
+    "n_records": 36,
+    "unplaced": 0,
+    "official_structure_score": 0.12419247133082086,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 382
+      },
+      "1": {
+        "placed_pair": 26
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 408
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.7112375533428165,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 2187
+      },
+      "1": {
+        "placed_pair": 216
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-007",
+    "arm": "direct",
+    "n_records": 36,
+    "unplaced": 0,
+    "official_structure_score": 0.13806230411079579,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 781
+      },
+      "1": {
+        "placed_pair": 30
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 811
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.7552841250730423,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 2403
+      },
+      "1": {
+        "placed_pair": 204
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-008",
+    "arm": "direct",
+    "n_records": 36,
+    "unplaced": 0,
+    "official_structure_score": 0.13937651899400144,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 521
+      },
+      "1": {
+        "placed_pair": 31
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 552
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.6974345436676441,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 2185
+      },
+      "1": {
+        "placed_pair": 198
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-009",
+    "arm": "direct",
+    "n_records": 36,
+    "unplaced": 0,
+    "official_structure_score": 0.1390674558343923,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 411
+      },
+      "1": {
+        "placed_pair": 33
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 444
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.6224026662138062,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 1395
+      },
+      "1": {
+        "placed_pair": 207
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Design/mini-048",
+    "arm": "direct",
+    "n_records": 36,
+    "unplaced": 0,
+    "official_structure_score": 0.12514866665559413,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 663
+      },
+      "1": {
+        "placed_pair": 24
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 687
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.7272210369893554,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 2121
+      },
+      "1": {
+        "placed_pair": 216
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-003",
+    "arm": "direct",
+    "n_records": 48,
+    "unplaced": 0,
+    "official_structure_score": 0.13636282116620257,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 857
+      },
+      "1": {
+        "placed_pair": 170
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 1027
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.31247343715444253,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 2627
+      },
+      "1": {
+        "placed_pair": 464
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-005",
+    "arm": "direct",
+    "n_records": 42,
+    "unplaced": 0,
+    "official_structure_score": 0.10798010003060814,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 643
+      },
+      "1": {
+        "placed_pair": 148
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 791
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.3157208981776496,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 2925
+      },
+      "1": {
+        "placed_pair": 422
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-010",
+    "arm": "direct",
+    "n_records": 51,
+    "unplaced": 0,
+    "official_structure_score": 0.09596061830444763,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 967
+      },
+      "1": {
+        "placed_pair": 103
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 1070
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.3675229120373787,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "1": {
+        "placed_pair": 585
+      },
+      "0": {
+        "placed_pair": 3275
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-017",
+    "arm": "direct",
+    "n_records": 46,
+    "unplaced": 0,
+    "official_structure_score": 0.07489582436234847,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 555
+      },
+      "1": {
+        "placed_pair": 165
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 720
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.28990371612107324,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 2123
+      },
+      "1": {
+        "placed_pair": 950
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-025",
+    "arm": "direct",
+    "n_records": 49,
+    "unplaced": 0,
+    "official_structure_score": 0.0873354776877053,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 790
+      },
+      "1": {
+        "placed_pair": 102
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 892
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.3349498235442351,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 3889
+      },
+      "1": {
+        "placed_pair": 422
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-030",
+    "arm": "direct",
+    "n_records": 59,
+    "unplaced": 0,
+    "official_structure_score": 0.05544796876269514,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 894
+      },
+      "1": {
+        "placed_pair": 73
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 967
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.29205857487292036,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "1": {
+        "placed_pair": 433
+      },
+      "0": {
+        "placed_pair": 6586
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-031",
+    "arm": "direct",
+    "n_records": 52,
+    "unplaced": 0,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.23461826594245327,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 3096
+      },
+      "1": {
+        "placed_pair": 675
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-037",
+    "arm": "direct",
+    "n_records": 49,
+    "unplaced": 0,
+    "official_structure_score": 0.06986166446076256,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 576
+      },
+      "1": {
+        "placed_pair": 126
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 702
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.2360457410012592,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 2722
+      },
+      "1": {
+        "placed_pair": 452
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-041",
+    "arm": "direct",
+    "n_records": 52,
+    "unplaced": 0,
+    "official_structure_score": 0.07648598808836944,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 954
+      },
+      "1": {
+        "placed_pair": 176
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 1130
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.22328620434624538,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 3336
+      },
+      "1": {
+        "placed_pair": 643
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-042",
+    "arm": "direct",
+    "n_records": 50,
+    "unplaced": 0,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.33500184166815145,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 4756
+      },
+      "1": {
+        "placed_pair": 346
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-043",
+    "arm": "direct",
+    "n_records": 40,
+    "unplaced": 0,
+    "official_structure_score": 0.11074264061502502,
+    "actual_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 642
+      },
+      "1": {
+        "placed_pair": 130
+      },
+      "2": {}
+    },
+    "actual_agreed_triplets": {
+      "placed_pair": 772
+    },
+    "directly_actioned_agreement_fraction": 1.0,
+    "same_subset_silhouette_structure_score": 0.243751528610317,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "1": {
+        "placed_pair": 368
+      },
+      "0": {
+        "placed_pair": 1425
+      },
+      "2": {}
+    }
+  },
+  {
+    "task": "Recap/mini-044",
+    "arm": "direct",
+    "n_records": 49,
+    "unplaced": 0,
+    "official_structure_score": 0.0,
+    "actual_agreed_triplets_by_level": {
+      "0": {},
+      "1": {},
+      "2": {}
+    },
+    "actual_agreed_triplets": {},
+    "directly_actioned_agreement_fraction": null,
+    "same_subset_silhouette_structure_score": 0.43070939898427046,
+    "same_subset_silhouette_agreed_triplets_by_level": {
+      "0": {
+        "placed_pair": 4046
+      },
+      "1": {
+        "placed_pair": 660
+      },
+      "2": {}
+    }
+  }
+]

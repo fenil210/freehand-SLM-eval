@@ -1,0 +1,287 @@
+[
+  {
+    "task": "Design/mini-005",
+    "record_count": 36,
+    "text_bytes": 25741,
+    "median_record_bytes": 589.0,
+    "gold_parent_count": 4,
+    "gold_leaf_count": 12,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-025",
+    "record_count": 49,
+    "text_bytes": 5243,
+    "median_record_bytes": 97,
+    "gold_parent_count": 3,
+    "gold_leaf_count": 10,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Design/mini-006",
+    "record_count": 36,
+    "text_bytes": 27297,
+    "median_record_bytes": 671.0,
+    "gold_parent_count": 4,
+    "gold_leaf_count": 12,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-043",
+    "record_count": 40,
+    "text_bytes": 3876,
+    "median_record_bytes": 92.5,
+    "gold_parent_count": 2,
+    "gold_leaf_count": 7,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Design/mini-048",
+    "record_count": 36,
+    "text_bytes": 30322,
+    "median_record_bytes": 809.0,
+    "gold_parent_count": 4,
+    "gold_leaf_count": 12,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-041",
+    "record_count": 52,
+    "text_bytes": 4854,
+    "median_record_bytes": 83.0,
+    "gold_parent_count": 2,
+    "gold_leaf_count": 7,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Design/mini-008",
+    "record_count": 36,
+    "text_bytes": 29127,
+    "median_record_bytes": 728.5,
+    "gold_parent_count": 4,
+    "gold_leaf_count": 12,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-003",
+    "record_count": 48,
+    "text_bytes": 4180,
+    "median_record_bytes": 75.0,
+    "gold_parent_count": 3,
+    "gold_leaf_count": 10,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Design/mini-007",
+    "record_count": 36,
+    "text_bytes": 25568,
+    "median_record_bytes": 585.5,
+    "gold_parent_count": 4,
+    "gold_leaf_count": 12,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-030",
+    "record_count": 59,
+    "text_bytes": 5287,
+    "median_record_bytes": 85,
+    "gold_parent_count": 3,
+    "gold_leaf_count": 12,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Design/mini-009",
+    "record_count": 36,
+    "text_bytes": 25373,
+    "median_record_bytes": 687.0,
+    "gold_parent_count": 4,
+    "gold_leaf_count": 12,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-017",
+    "record_count": 46,
+    "text_bytes": 4162,
+    "median_record_bytes": 75.0,
+    "gold_parent_count": 2,
+    "gold_leaf_count": 6,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Design/mini-003",
+    "record_count": 36,
+    "text_bytes": 28133,
+    "median_record_bytes": 678.0,
+    "gold_parent_count": 4,
+    "gold_leaf_count": 12,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-044",
+    "record_count": 49,
+    "text_bytes": 5153,
+    "median_record_bytes": 89,
+    "gold_parent_count": 3,
+    "gold_leaf_count": 10,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-005",
+    "record_count": 42,
+    "text_bytes": 4444,
+    "median_record_bytes": 96.5,
+    "gold_parent_count": 2,
+    "gold_leaf_count": 7,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-031",
+    "record_count": 52,
+    "text_bytes": 3728,
+    "median_record_bytes": 63.0,
+    "gold_parent_count": 2,
+    "gold_leaf_count": 8,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-010",
+    "record_count": 51,
+    "text_bytes": 4911,
+    "median_record_bytes": 85,
+    "gold_parent_count": 3,
+    "gold_leaf_count": 10,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-037",
+    "record_count": 49,
+    "text_bytes": 5288,
+    "median_record_bytes": 92,
+    "gold_parent_count": 2,
+    "gold_leaf_count": 8,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  },
+  {
+    "task": "Recap/mini-042",
+    "record_count": 50,
+    "text_bytes": 3982,
+    "median_record_bytes": 64.0,
+    "gold_parent_count": 3,
+    "gold_leaf_count": 12,
+    "completed_arms": [
+      "freehand",
+      "react",
+      "direct",
+      "silhouette",
+      "fixed_cut"
+    ]
+  }
+]

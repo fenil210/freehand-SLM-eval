@@ -1,0 +1,25 @@
+# Local dependencies and interpreter state
+.venv/
+__pycache__/
+*.py[cod]
+/src/
+/upstream-freehand.tar.gz
+/phase1/infoorg/up/
+/phase1/setup/llama-*
+*.gguf
+*.part
+*.part.*
+
+# Replayed benchmark inputs, workspaces and raw outputs
+/phase1/infoorg/comparative-runs/
+/phase1/infoorg/comparative-logs/
+/phase1/infoorg/comparative-author/
+/phase1/infoorg/comparative-interruptions/
+/phase1/infoorg/batching-dev-runs/
+/phase1/infoorg/batching-dev-logs/
+/phase1/infoorg/smoke/
+/phase1/infoorg/*.json
+/phase1/infoorg/*.jsonl
+/phase1/infoorg/*.log
+/figures/*.png
+/figures/*.pdf

@@ -1,0 +1,339 @@
+[
+  {
+    "task": "Design/mini-003",
+    "completed_requests": 27,
+    "requested_tools": {
+      "list_files": 1,
+      "search_files": 5,
+      "read_file": 21
+    },
+    "first_move_request": null,
+    "rejected_tools": 0,
+    "unplaced": 36,
+    "score": 0.0,
+    "wall_s": 484.2332913690043,
+    "status": "execution_failure"
+  },
+  {
+    "task": "Design/mini-005",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 2,
+      "search_files": 10,
+      "read_file": 17,
+      "move_files": 3
+    },
+    "first_move_request": {
+      "turn": 18,
+      "cumulative_rpc_seconds": 176.5864746249972
+    },
+    "rejected_tools": 0,
+    "unplaced": 25,
+    "score": 0.3413463597867076,
+    "wall_s": 390.7833852720032,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Design/mini-006",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 1,
+      "search_files": 12,
+      "read_file": 18,
+      "check_inventory": 1
+    },
+    "first_move_request": null,
+    "rejected_tools": 0,
+    "unplaced": 36,
+    "score": 0.0,
+    "wall_s": 448.0008025779971,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Design/mini-007",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 2,
+      "search_files": 18,
+      "read_file": 12
+    },
+    "first_move_request": null,
+    "rejected_tools": 0,
+    "unplaced": 36,
+    "score": 0.0,
+    "wall_s": 357.1803603640001,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Design/mini-008",
+    "completed_requests": 29,
+    "requested_tools": {
+      "list_files": 1,
+      "search_files": 8,
+      "read_file": 16,
+      "move_files": 3,
+      "check_inventory": 1
+    },
+    "first_move_request": {
+      "turn": 26,
+      "cumulative_rpc_seconds": 407.40299644000334
+    },
+    "rejected_tools": 0,
+    "unplaced": 22,
+    "score": 0.34994041876885446,
+    "wall_s": 487.2082661470049,
+    "status": "execution_failure"
+  },
+  {
+    "task": "Design/mini-009",
+    "completed_requests": 26,
+    "requested_tools": {
+      "list_files": 2,
+      "search_files": 9,
+      "read_file": 11,
+      "move_files": 3,
+      "check_inventory": 1
+    },
+    "first_move_request": {
+      "turn": 17,
+      "cumulative_rpc_seconds": 230.84287717198458
+    },
+    "rejected_tools": 0,
+    "unplaced": 0,
+    "score": 0.2617615720109276,
+    "wall_s": 481.1395011229979,
+    "status": "execution_failure"
+  },
+  {
+    "task": "Design/mini-048",
+    "completed_requests": 24,
+    "requested_tools": {
+      "list_files": 1,
+      "search_files": 5,
+      "read_file": 14,
+      "move_files": 3,
+      "check_inventory": 1
+    },
+    "first_move_request": {
+      "turn": 21,
+      "cumulative_rpc_seconds": 291.080784252008
+    },
+    "rejected_tools": 0,
+    "unplaced": 0,
+    "score": 0.19740035250104787,
+    "wall_s": 479.7118066030016,
+    "status": "execution_failure"
+  },
+  {
+    "task": "Recap/mini-003",
+    "completed_requests": 30,
+    "requested_tools": {
+      "list_files": 1,
+      "search_files": 10,
+      "read_file": 13,
+      "move_files": 3,
+      "check_inventory": 2
+    },
+    "first_move_request": {
+      "turn": 15,
+      "cumulative_rpc_seconds": 129.6181984180148
+    },
+    "rejected_tools": 0,
+    "unplaced": 41,
+    "score": 0.20486815367827635,
+    "wall_s": 323.2847736240001,
+    "status": "model_final_response"
+  },
+  {
+    "task": "Recap/mini-005",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 2,
+      "search_files": 7,
+      "read_file": 23
+    },
+    "first_move_request": null,
+    "rejected_tools": 0,
+    "unplaced": 42,
+    "score": 0.0,
+    "wall_s": 290.71932670599926,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Recap/mini-010",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 1,
+      "search_files": 4,
+      "read_file": 27
+    },
+    "first_move_request": null,
+    "rejected_tools": 0,
+    "unplaced": 51,
+    "score": 0.0,
+    "wall_s": 301.2929165969981,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Recap/mini-017",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 1,
+      "search_files": 4,
+      "read_file": 27
+    },
+    "first_move_request": null,
+    "rejected_tools": 0,
+    "unplaced": 46,
+    "score": 0.0,
+    "wall_s": 283.3868738020028,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Recap/mini-025",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 1,
+      "search_files": 4,
+      "read_file": 22,
+      "move_files": 4,
+      "check_inventory": 1
+    },
+    "first_move_request": {
+      "turn": 28,
+      "cumulative_rpc_seconds": 281.2345800389885
+    },
+    "rejected_tools": 0,
+    "unplaced": 29,
+    "score": 0.25587978751125534,
+    "wall_s": 379.1274134030027,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Recap/mini-030",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 1,
+      "search_files": 4,
+      "read_file": 25,
+      "move_files": 2
+    },
+    "first_move_request": {
+      "turn": 31,
+      "cumulative_rpc_seconds": 383.21396476899827
+    },
+    "rejected_tools": 0,
+    "unplaced": 44,
+    "score": 0.2525723704692997,
+    "wall_s": 411.93206326599466,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Recap/mini-031",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 2,
+      "search_files": 19,
+      "read_file": 7,
+      "move_files": 3,
+      "check_inventory": 1
+    },
+    "first_move_request": {
+      "turn": 15,
+      "cumulative_rpc_seconds": 134.02781020799011
+    },
+    "rejected_tools": 0,
+    "unplaced": 0,
+    "score": 0.1464424500565236,
+    "wall_s": 354.5167794719964,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Recap/mini-037",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 1,
+      "search_files": 6,
+      "read_file": 25
+    },
+    "first_move_request": null,
+    "rejected_tools": 0,
+    "unplaced": 49,
+    "score": 0.0,
+    "wall_s": 296.3702340469972,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Recap/mini-041",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 2,
+      "search_files": 4,
+      "read_file": 23,
+      "move_files": 3
+    },
+    "first_move_request": {
+      "turn": 27,
+      "cumulative_rpc_seconds": 259.5850969390158
+    },
+    "rejected_tools": 0,
+    "unplaced": 32,
+    "score": 0.21936383225357964,
+    "wall_s": 405.74264134900295,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Recap/mini-042",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 2,
+      "search_files": 4,
+      "read_file": 24,
+      "move_files": 2
+    },
+    "first_move_request": {
+      "turn": 30,
+      "cumulative_rpc_seconds": 334.27402860500297
+    },
+    "rejected_tools": 0,
+    "unplaced": 30,
+    "score": 0.24903784907891266,
+    "wall_s": 423.15203734000534,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Recap/mini-043",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 2,
+      "search_files": 4,
+      "read_file": 20,
+      "move_files": 5,
+      "check_inventory": 1
+    },
+    "first_move_request": {
+      "turn": 14,
+      "cumulative_rpc_seconds": 124.31360307599243
+    },
+    "rejected_tools": 0,
+    "unplaced": 35,
+    "score": 0.13793048062450444,
+    "wall_s": 298.8257144309973,
+    "status": "decision_turn_limit"
+  },
+  {
+    "task": "Recap/mini-044",
+    "completed_requests": 32,
+    "requested_tools": {
+      "list_files": 1,
+      "search_files": 4,
+      "read_file": 27
+    },
+    "first_move_request": null,
+    "rejected_tools": 0,
+    "unplaced": 49,
+    "score": 0.0,
+    "wall_s": 281.7760932040037,
+    "status": "decision_turn_limit"
+  }
+]

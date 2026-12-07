@@ -1,0 +1,30 @@
+[
+  {
+    "task": "Design-mini-007",
+    "original_complete_responses": 18,
+    "rerun_complete_responses": 32,
+    "common_response_prefix": 18,
+    "entire_original_prefix_reproduced": true
+  },
+  {
+    "task": "Design-mini-009",
+    "original_complete_responses": 10,
+    "rerun_complete_responses": 26,
+    "common_response_prefix": 10,
+    "entire_original_prefix_reproduced": true
+  },
+  {
+    "task": "Design-mini-048",
+    "original_complete_responses": 9,
+    "rerun_complete_responses": 24,
+    "common_response_prefix": 9,
+    "entire_original_prefix_reproduced": true
+  },
+  {
+    "task": "Recap-mini-031",
+    "original_complete_responses": 14,
+    "rerun_complete_responses": 32,
+    "common_response_prefix": 14,
+    "entire_original_prefix_reproduced": true
+  }
+]

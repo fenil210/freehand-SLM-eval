@@ -1,0 +1,302 @@
+[
+  {
+    "task": "Design/mini-003",
+    "model_calls": 24,
+    "successful_ops": {
+      "cat": 21
+    },
+    "unique_records_read": 21,
+    "single_file_reads": 21,
+    "wildcard_reads": 0,
+    "denied_ops": 3,
+    "unique_moves": 0,
+    "unplaced": 36,
+    "score": 0.0,
+    "wall_s": 478.2301279269959,
+    "stop": "Cancelled()"
+  },
+  {
+    "task": "Design/mini-005",
+    "model_calls": 31,
+    "successful_ops": {
+      "cat": 30
+    },
+    "unique_records_read": 30,
+    "single_file_reads": 30,
+    "wildcard_reads": 0,
+    "denied_ops": 1,
+    "unique_moves": 0,
+    "unplaced": 36,
+    "score": 0.0,
+    "wall_s": 483.86120299899994,
+    "stop": "Cancelled()"
+  },
+  {
+    "task": "Design/mini-006",
+    "model_calls": 29,
+    "successful_ops": {
+      "cat": 26
+    },
+    "unique_records_read": 26,
+    "single_file_reads": 26,
+    "wildcard_reads": 0,
+    "denied_ops": 3,
+    "unique_moves": 0,
+    "unplaced": 36,
+    "score": 0.0,
+    "wall_s": 477.03149334400223,
+    "stop": "Cancelled()"
+  },
+  {
+    "task": "Design/mini-007",
+    "model_calls": 26,
+    "successful_ops": {
+      "cat": 23
+    },
+    "unique_records_read": 23,
+    "single_file_reads": 23,
+    "wildcard_reads": 0,
+    "denied_ops": 3,
+    "unique_moves": 0,
+    "unplaced": 36,
+    "score": 0.0,
+    "wall_s": 478.93329523300054,
+    "stop": "Cancelled()"
+  },
+  {
+    "task": "Design/mini-008",
+    "model_calls": 28,
+    "successful_ops": {
+      "cat": 25
+    },
+    "unique_records_read": 25,
+    "single_file_reads": 25,
+    "wildcard_reads": 0,
+    "denied_ops": 3,
+    "unique_moves": 0,
+    "unplaced": 36,
+    "score": 0.0,
+    "wall_s": 482.7426325319975,
+    "stop": "Cancelled()"
+  },
+  {
+    "task": "Design/mini-009",
+    "model_calls": 29,
+    "successful_ops": {
+      "cat": 26
+    },
+    "unique_records_read": 26,
+    "single_file_reads": 26,
+    "wildcard_reads": 0,
+    "denied_ops": 3,
+    "unique_moves": 0,
+    "unplaced": 36,
+    "score": 0.0,
+    "wall_s": 485.9973369289946,
+    "stop": "Cancelled()"
+  },
+  {
+    "task": "Design/mini-048",
+    "model_calls": 26,
+    "successful_ops": {
+      "cat": 23
+    },
+    "unique_records_read": 23,
+    "single_file_reads": 23,
+    "wildcard_reads": 0,
+    "denied_ops": 3,
+    "unique_moves": 0,
+    "unplaced": 36,
+    "score": 0.0,
+    "wall_s": 477.57215028399514,
+    "stop": "Cancelled()"
+  },
+  {
+    "task": "Recap/mini-003",
+    "model_calls": 32,
+    "successful_ops": {
+      "cat": 31
+    },
+    "unique_records_read": 31,
+    "single_file_reads": 31,
+    "wildcard_reads": 0,
+    "denied_ops": 1,
+    "unique_moves": 0,
+    "unplaced": 48,
+    "score": 0.0,
+    "wall_s": 347.13692888199876,
+    "stop": "stopped_max_turns"
+  },
+  {
+    "task": "Recap/mini-005",
+    "model_calls": 8,
+    "successful_ops": {
+      "cat": 4
+    },
+    "unique_records_read": 4,
+    "single_file_reads": 4,
+    "wildcard_reads": 0,
+    "denied_ops": 3,
+    "unique_moves": 0,
+    "unplaced": 42,
+    "score": 0.0,
+    "wall_s": 281.087555332997,
+    "stop": "done"
+  },
+  {
+    "task": "Recap/mini-010",
+    "model_calls": 4,
+    "successful_ops": {},
+    "unique_records_read": 0,
+    "single_file_reads": 0,
+    "wildcard_reads": 0,
+    "denied_ops": 3,
+    "unique_moves": 0,
+    "unplaced": 51,
+    "score": 0.0,
+    "wall_s": 168.53834667200135,
+    "stop": "done"
+  },
+  {
+    "task": "Recap/mini-017",
+    "model_calls": 5,
+    "successful_ops": {},
+    "unique_records_read": 0,
+    "single_file_reads": 0,
+    "wildcard_reads": 0,
+    "denied_ops": 4,
+    "unique_moves": 0,
+    "unplaced": 46,
+    "score": 0.0,
+    "wall_s": 194.75210243600304,
+    "stop": "done"
+  },
+  {
+    "task": "Recap/mini-025",
+    "model_calls": 32,
+    "successful_ops": {
+      "cat": 31
+    },
+    "unique_records_read": 31,
+    "single_file_reads": 31,
+    "wildcard_reads": 0,
+    "denied_ops": 1,
+    "unique_moves": 0,
+    "unplaced": 49,
+    "score": 0.0,
+    "wall_s": 352.3349457580043,
+    "stop": "stopped_max_turns"
+  },
+  {
+    "task": "Recap/mini-030",
+    "model_calls": 32,
+    "successful_ops": {
+      "cat": 31
+    },
+    "unique_records_read": 31,
+    "single_file_reads": 31,
+    "wildcard_reads": 0,
+    "denied_ops": 1,
+    "unique_moves": 0,
+    "unplaced": 59,
+    "score": 0.0,
+    "wall_s": 376.06386769700475,
+    "stop": "stopped_max_turns"
+  },
+  {
+    "task": "Recap/mini-031",
+    "model_calls": 32,
+    "successful_ops": {
+      "cat": 31
+    },
+    "unique_records_read": 31,
+    "single_file_reads": 31,
+    "wildcard_reads": 0,
+    "denied_ops": 1,
+    "unique_moves": 0,
+    "unplaced": 52,
+    "score": 0.0,
+    "wall_s": 366.20124529799796,
+    "stop": "stopped_max_turns"
+  },
+  {
+    "task": "Recap/mini-037",
+    "model_calls": 31,
+    "successful_ops": {
+      "cat": 30
+    },
+    "unique_records_read": 30,
+    "single_file_reads": 30,
+    "wildcard_reads": 0,
+    "denied_ops": 1,
+    "unique_moves": 0,
+    "unplaced": 49,
+    "score": 0.0,
+    "wall_s": 481.5443358420016,
+    "stop": "Cancelled()"
+  },
+  {
+    "task": "Recap/mini-041",
+    "model_calls": 32,
+    "successful_ops": {
+      "cat": 31
+    },
+    "unique_records_read": 31,
+    "single_file_reads": 31,
+    "wildcard_reads": 0,
+    "denied_ops": 1,
+    "unique_moves": 0,
+    "unplaced": 52,
+    "score": 0.0,
+    "wall_s": 415.34120934300154,
+    "stop": "stopped_max_turns"
+  },
+  {
+    "task": "Recap/mini-042",
+    "model_calls": 32,
+    "successful_ops": {
+      "cat": 31
+    },
+    "unique_records_read": 31,
+    "single_file_reads": 31,
+    "wildcard_reads": 0,
+    "denied_ops": 1,
+    "unique_moves": 0,
+    "unplaced": 50,
+    "score": 0.0,
+    "wall_s": 351.63974367899937,
+    "stop": "stopped_max_turns"
+  },
+  {
+    "task": "Recap/mini-043",
+    "model_calls": 32,
+    "successful_ops": {
+      "cat": 31
+    },
+    "unique_records_read": 31,
+    "single_file_reads": 31,
+    "wildcard_reads": 0,
+    "denied_ops": 1,
+    "unique_moves": 0,
+    "unplaced": 40,
+    "score": 0.0,
+    "wall_s": 314.4724843820004,
+    "stop": "stopped_max_turns"
+  },
+  {
+    "task": "Recap/mini-044",
+    "model_calls": 32,
+    "successful_ops": {
+      "cat": 31
+    },
+    "unique_records_read": 31,
+    "single_file_reads": 31,
+    "wildcard_reads": 0,
+    "denied_ops": 1,
+    "unique_moves": 0,
+    "unplaced": 49,
+    "score": 0.0,
+    "wall_s": 358.2304772439966,
+    "stop": "stopped_max_turns"
+  }
+]

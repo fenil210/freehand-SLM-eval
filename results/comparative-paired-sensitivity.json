@@ -1,0 +1,74 @@
+{
+  "freehand_minus_react": {
+    "n": 19,
+    "n_by_family": {
+      "Design": 7,
+      "Recap": 12
+    },
+    "per_family_delta": {
+      "Design": -0.16434981472393392,
+      "Recap": -0.12217457697269597
+    },
+    "pooled_delta": -0.13771282245999417,
+    "equal_family_weight_delta": -0.14326219584831495,
+    "packet_bootstrap_95": [
+      -0.19434018463626176,
+      -0.08172040809224855
+    ],
+    "note": "This quantifies selected-packet variation, not uncertainty across new domains."
+  },
+  "freehand_minus_direct": {
+    "n": 19,
+    "n_by_family": {
+      "Design": 7,
+      "Recap": 12
+    },
+    "per_family_delta": {
+      "Design": -0.12642646093352847,
+      "Recap": -0.06792275862318035
+    },
+    "pooled_delta": -0.08947675421120335,
+    "equal_family_weight_delta": -0.0971746097783544,
+    "packet_bootstrap_95": [
+      -0.10507401971467063,
+      -0.07276782842874963
+    ],
+    "note": "This quantifies selected-packet variation, not uncertainty across new domains."
+  },
+  "freehand_minus_silhouette": {
+    "n": 19,
+    "n_by_family": {
+      "Design": 7,
+      "Recap": 12
+    },
+    "per_family_delta": {
+      "Design": -0.718094855776059,
+      "Recap": -0.30133686187169967
+    },
+    "pooled_delta": -0.4548792806785689,
+    "equal_family_weight_delta": -0.5097158588238794,
+    "packet_bootstrap_95": [
+      -0.4799964633151074,
+      -0.4303867076946592
+    ],
+    "note": "This quantifies selected-packet variation, not uncertainty across new domains."
+  },
+  "freehand_minus_fixed_cut": {
+    "n": 19,
+    "n_by_family": {
+      "Design": 7,
+      "Recap": 12
+    },
+    "per_family_delta": {
+      "Design": -0.46333118112128235,
+      "Recap": -0.08971108742136336
+    },
+    "pooled_delta": -0.22736059562659666,
+    "equal_family_weight_delta": -0.27652113427132285,
+    "packet_bootstrap_95": [
+      -0.2451699109118003,
+      -0.20950277817548954
+    ],
+    "note": "This quantifies selected-packet variation, not uncertainty across new domains."
+  }
+}
